@@ -1,0 +1,249 @@
+{
+  "title": "Catalogo dei corsi di formazione interna",
+  "description": "Consulta i corsi disponibili, verifica date e posti e gestisci le iscrizioni.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "corsi-disponibili",
+      "title": "Corsi disponibili",
+      "description": "Catalogo dei corsi con docente, calendario e posti residui.",
+      "metrics": [
+        {
+          "label": "Corsi pubblicati",
+          "value": "8"
+        },
+        {
+          "label": "Posti disponibili",
+          "value": "47"
+        },
+        {
+          "label": "Prossimo corso",
+          "value": "12/05/2025"
+        }
+      ],
+      "columns": [
+        "Corso",
+        "Categoria",
+        "Docente",
+        "Data",
+        "Posti disponibili"
+      ],
+      "rows": [
+        [
+          "Scrittura chiara",
+          "Comunicazione",
+          "Lumo Varen",
+          "12/05/2025",
+          "6"
+        ],
+        [
+          "Strumenti per i dati",
+          "Competenze digitali",
+          "Nubi Sorel",
+          "14/05/2025",
+          "8"
+        ],
+        [
+          "Gestire i progetti",
+          "Organizzazione",
+          "Vela Tirin",
+          "16/05/2025",
+          "5"
+        ],
+        [
+          "Accessibilità dei documenti",
+          "Competenze digitali",
+          "Lumo Varen",
+          "19/05/2025",
+          "4"
+        ],
+        [
+          "Facilitare le riunioni",
+          "Comunicazione",
+          "Nubi Sorel",
+          "21/05/2025",
+          "7"
+        ],
+        [
+          "Pianificazione del lavoro",
+          "Organizzazione",
+          "Vela Tirin",
+          "23/05/2025",
+          "6"
+        ],
+        [
+          "Archivi digitali",
+          "Competenze digitali",
+          "Lumo Varen",
+          "26/05/2025",
+          "5"
+        ],
+        [
+          "Presentare con efficacia",
+          "Comunicazione",
+          "Nubi Sorel",
+          "28/05/2025",
+          "6"
+        ]
+      ],
+      "form": [
+        "Corso",
+        "Categoria",
+        "Docente",
+        "Data",
+        "Posti disponibili"
+      ]
+    },
+    {
+      "id": "iscrizioni",
+      "title": "Iscrizioni",
+      "description": "Elenco delle iscrizioni ricevute e del relativo stato.",
+      "metrics": [
+        {
+          "label": "Iscrizioni registrate",
+          "value": "8"
+        },
+        {
+          "label": "Confermate",
+          "value": "5"
+        },
+        {
+          "label": "In attesa",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Corso",
+        "Partecipante",
+        "Data iscrizione",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Scrittura chiara",
+          "Rivo Lant",
+          "02/05/2025",
+          "Confermata"
+        ],
+        [
+          "Strumenti per i dati",
+          "Mira Tovel",
+          "03/05/2025",
+          "In attesa"
+        ],
+        [
+          "Gestire i progetti",
+          "Seli Nuran",
+          "04/05/2025",
+          "Confermata"
+        ],
+        [
+          "Accessibilità dei documenti",
+          "Tavi Rolen",
+          "05/05/2025",
+          "In attesa"
+        ],
+        [
+          "Facilitare le riunioni",
+          "Neri Vasso",
+          "06/05/2025",
+          "Confermata"
+        ],
+        [
+          "Pianificazione del lavoro",
+          "Lira Monel",
+          "07/05/2025",
+          "Confermata"
+        ],
+        [
+          "Archivi digitali",
+          "Vori Sanel",
+          "08/05/2025",
+          "In attesa"
+        ],
+        [
+          "Presentare con efficacia",
+          "Deni Ruvin",
+          "09/05/2025",
+          "Confermata"
+        ]
+      ],
+      "form": [
+        "Corso",
+        "Partecipante",
+        "Data iscrizione",
+        "Stato"
+      ]
+    },
+    {
+      "id": "docenti",
+      "title": "Docenti",
+      "description": "Elenco dei docenti e delle rispettive aree formative.",
+      "metrics": [
+        {
+          "label": "Docenti attivi",
+          "value": "6"
+        },
+        {
+          "label": "Aree formative",
+          "value": "3"
+        },
+        {
+          "label": "Corsi assegnati",
+          "value": "8"
+        }
+      ],
+      "columns": [
+        "Docente",
+        "Area formativa",
+        "Corsi assegnati",
+        "Disponibilità"
+      ],
+      "rows": [
+        [
+          "Lumo Varen",
+          "Comunicazione",
+          "3",
+          "Disponibile"
+        ],
+        [
+          "Nubi Sorel",
+          "Competenze digitali",
+          "3",
+          "Disponibile"
+        ],
+        [
+          "Vela Tirin",
+          "Organizzazione",
+          "2",
+          "Parziale"
+        ],
+        [
+          "Reni Mavor",
+          "Comunicazione",
+          "1",
+          "Disponibile"
+        ],
+        [
+          "Sova Lerin",
+          "Competenze digitali",
+          "1",
+          "Parziale"
+        ],
+        [
+          "Teli Nuran",
+          "Organizzazione",
+          "1",
+          "Disponibile"
+        ]
+      ],
+      "form": [
+        "Docente",
+        "Area formativa",
+        "Corsi assegnati",
+        "Disponibilità"
+      ]
+    }
+  ],
+  "layout": "schede"
+}
